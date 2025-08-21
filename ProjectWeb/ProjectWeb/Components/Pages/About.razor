@@ -1,0 +1,157 @@
+﻿@page "/about"
+
+<style>
+    body {
+        background: linear-gradient(135deg, #f4f7f6 0%, #e0f2fe 100%);
+        color: #333;
+        font-family: 'Segoe UI', 'Arial', sans-serif;
+    }
+
+    .container {
+        max-width: 950px;
+        margin: 0 auto;
+        padding: 0 1.2em 1.2em 1.2em;
+    }
+
+    section {
+        padding: 1.5em 0 1.2em 0;
+        margin-bottom: 1.2em;
+        border-radius: 18px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+        background: #fff;
+        border: none;
+        position: relative;
+        overflow: hidden;
+        transition: box-shadow 0.2s;
+    }
+
+    section:not(.hero):before {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 5px;
+        background: linear-gradient(90deg, #ffa500 0%, #0056b3 100%);
+        border-radius: 18px 18px 0 0;
+        opacity: 0.15;
+    }
+
+    h1, h2 {
+        color: #0056b3;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2em;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 0.4em;
+        padding-top: 0.4em;
+        margin-bottom: 1em;
+    }
+
+    ul {
+        list-style-type: disc;
+        margin-left: 20px;
+    }
+
+    .team-list li {
+        margin-bottom: 0.4em;
+    }
+
+    .school-name {
+        font-style: italic;
+        color: #555;
+    }
+
+    footer {
+        background-color: #333;
+        color: #ccc;
+        text-align: center;
+        padding: 1em 0;
+        margin-top: 2em;
+        font-size: 0.9em;
+        border-radius: 12px 12px 0 0;
+        box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+    }
+
+    footer p {
+        margin: 0;
+    }
+
+    footer a {
+        color: #ffa500;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+    @@media (max-width: 600px) {
+        .container
+
+    {
+        padding-left: 1em !important;
+        padding-right: 1em !important;
+    }
+
+    section {
+        padding-left: 1em !important;
+        padding-right: 1em !important;
+    }
+
+    }
+</style>
+
+<main>
+    <section>
+        <div class="container">
+            <h1>За Проекта „Образованието е Бъдеще“</h1>
+            <p>Добре дошли на страницата на нашия социален проект! „Образованието е Бъдеще“ е инициатива, създадена с цел да подпомогне учениците от <strong>7. клас в София</strong> и техните родители в един от най-важните моменти – избора на гимназия.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Нашата Мисия</h2>
+            <p>Знаем, че изборът на подходящо училище след 7. клас е ключов за бъдещото развитие, но често е съпътстван от несигурност и липса на достъпна, структурирана и обективна информация. Образователната система предлага много възможности – профилирани гимназии, професионални училища, дуално обучение – но ориентирането в тях може да бъде предизвикателство.</p>
+            <ul>
+                <li><strong>Централизирана и актуална информация</strong> за софийските гимназии, техните профили и програми.</li>
+                <li><strong>Интерактивна платформа</strong>, която да помогне на учениците да открият училищата, които най-добре отговарят на техните интереси, таланти и амбиции.</li>
+                <li><strong>Насоки</strong>, базирани на реални данни и мнения от настоящи ученици.</li>
+            </ul>
+            <p>Вярваме, че с правилната информация всеки ученик може да направи информиран избор, който да го вдъхнови и подготви за успешна реализация.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Кои сме ние?</h2>
+            <p>Ние сме екип от ученици от <strong>11.Б клас</strong> на <span class="school-name">Националната природо-математическа гимназия „Акад. Любомир Чакалов“ (НПМГ)</span>, София.</p>
+            <p>Създадохме този проект, водени от желанието да помогнем на по-малките ученици да преминат по-леко през процеса на кандидатстване, който ние самите сме изпитали. Нашият екип включва:</p>
+            <ul class="team-list">
+                <li>Петер Димитров</li>
+                <li>Виктор Великов</li>
+                <li>Михаил Желязков</li>
+                <li>Ивайло Йорданов</li>
+                <li>Мартин Панчаревски</li>
+                <li>Емилиан Андреев</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Какво правим?</h2>
+            <p>Събираме и систематизираме информация от различни източници, провеждаме анкети сред ученици от 8. до 12. клас и разработваме онлайн платформа. Тази платформа ще позволи на седмокласниците да изследват възможностите и да получат персонализирани препоръки за най-подходящите за тях гимназии.</p>
+            <p>Благодарим ви, че се интересувате от нашия проект!</p>
+            <p><span class="school-name">Проектът се реализира в рамките на учебната програма на НПМГ „Акад. Любомир Чакалов“.</span></p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Проект „Образованието е Бъдеще“ | Инициатива на ученици от <a href="https://npmg.org/" target="_blank">НПМГ „Акад. Л. Чакалов“</a></p>
+        <p><a href="/about">За проекта</a></p>
+    </div>
+</footer>
